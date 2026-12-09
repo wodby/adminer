@@ -3,7 +3,7 @@
 BASE_IMAGE_REPOSITORY := wodby/php
 BASE_IMAGE_VERSION_SUFFIX :=
 
-BASE_IMAGE_DIGEST_8.4-apache := sha256:598ca4a016fe3e923e035ff6c5cffc9ec008072ae34e3dfe367c8810315a948e
+BASE_IMAGE_DIGEST_8.4-apache := sha256:e0cda1015f8ec5c7652450bddda84ce3c8d31ac844ed93519bca952ec507b0e9
 BASE_IMAGE_DIGEST_8.4-apache-r21 := sha256:b900b8ce90355463db47676d96d222d8e290d52de0aed947e131d9ebcd79ba7a
 
 # Fail before building when a version or variant has no reviewed pin.
